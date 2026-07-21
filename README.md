@@ -1,4 +1,3 @@
-building things quietly.
-not everything is public.
+quet guy, loud builder
 
 contact: kyukarago@gmail.com
