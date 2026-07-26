@@ -1,3 +1,3 @@
-quet guy, loud builder
+just a normal guy
 
-contact: kyukarago@gmail.com
+contact: no need for that ;)
